@@ -2,6 +2,8 @@
 
 ## Class 25
 
+Course evaluations: <https://dickinson.campuslabs.com/eval-home/direct/3908756>
+
 Exam 3 review: [exam3-review.pdf](./class25/exam3-review.pdf)
 
 For additional practice problems, see the link below in class 24.
