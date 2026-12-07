@@ -3,7 +3,7 @@
 ## Class 28
 
 Announcements:
-* Please read the [final exam cover sheet](./math121-final-exam-cover-sheet.pdf) carefully. Note especially that the exam is divided into two parts, with an optional bathroom break between the two parts. Other details are on the [exams page](../exams/index.md#final-exam).
+* Please read the [final exam cover sheet](../exams/math121-final-exam-cover-sheet.pdf) carefully. Note especially that the exam is divided into two parts, with an optional bathroom break between the two parts. Other details are on the [exams page](../exams/index.md#final-exam).
 
 Today: final exam review.
 
