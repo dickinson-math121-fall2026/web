@@ -77,3 +77,11 @@ worth a total of approximately 75 points on the exam.
 One side of handwritten notes are permitted. No bathroom breaks are permitted.
   
 Some practice questions for Exam 3 are available on a separate page: [Practice Questions for Exam 3](./practice-qus-exam3.pdf)
+
+## Final exam
+
+Please read the [final exam cover sheet](./math121-final-exam-cover-sheet.pdf) carefully. Note especially that the exam is divided into two parts, with an optional bathroom break between the two parts. 
+
+The final exam will be comprehensive, covering all material from the course. The duration of the exam is 180 minutes, and there will be questions worth a total of approximately 130 points on the exam.
+
+You may bring two sides of handwritten notes, as well as a non-graphing non-programmable calculator and the three pages of MATH121 statistical tables. 

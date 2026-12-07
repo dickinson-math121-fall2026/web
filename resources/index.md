@@ -1,5 +1,23 @@
 # Detailed schedule and resources
 
+## Class 28
+
+Announcements:
+* Please read the [final exam cover sheet](./math121-final-exam-cover-sheet.pdf) carefully. Note especially that the exam is divided into two parts, with an optional bathroom break between the two parts. Other details are on the [exams page](../exams/index.md#final-exam).
+
+Today: final exam review.
+
+## Class 27
+
+Announcements:
+* [Exam 3 questions and solutions](https://courses.dickinson.edu/d2l/le/lessons/13312/units/199215) are available on Brightspace.
+
+Today: final exam review.
+
+## Class 26
+
+Midterm exam 3.
+
 ## Class 25
 
 Course evaluations: <https://dickinson.campuslabs.com/eval-home/direct/3908756>
